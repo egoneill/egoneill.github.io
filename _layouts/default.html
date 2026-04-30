@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            {% if page.title %}{{ page.title }} - {% endif %}Eric O'Neill
+        </title>
+        <link
+            rel="stylesheet"
+            href="{{ '/assets/css/style.css' | relative_url }}"
+        />
+        <link
+            rel="icon"
+            href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🍺</text></svg>"
+        />
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="{{ '/' | relative_url }}" class="nav-logo"
+                    >Eric O'Neill</a
+                >
+                <ul class="nav-menu">
+                    <li>
+                        <a href="{{ '/' | relative_url }}" class="nav-link"
+                            >Home</a
+                        >
+                    </li>
+                    <li>
+                        <a href="{{ '/blog/' | relative_url }}" class="nav-link"
+                            >Patio Reviews</a
+                        >
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content">{{ content }}</main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Eric O'Neill. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

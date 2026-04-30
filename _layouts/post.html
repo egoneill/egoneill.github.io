@@ -1,0 +1,26 @@
+---
+layout: default
+---
+
+<article class="post">
+    <header class="post-header">
+        <h1 class="post-title">{{ page.title }}</h1>
+        <div class="post-meta">
+            <span class="location">📍 {{ page.location }}</span>
+            <span class="date">📅 {{ page.date | date: "%B %d, %Y" }}</span>
+        </div>
+        {% if page.weather %}
+        <div class="post-weather">
+            <span>🌡️ {{ page.weather }}</span>
+        </div>
+        {% endif %}
+    </header>
+
+    <div class="post-content">{{ content }}</div>
+
+    <footer class="post-footer">
+        <a href="{{ '/blog/' | relative_url }}" class="back-link"
+            >← Back to all reviews</a
+        >
+    </footer>
+</article>
